@@ -8,3 +8,4 @@ from RoomCardPatch import RoomCardPatch
 from ThemeScalePatch import ThemeScalePatch
 from MarketWearPatch import MarketWearPatch
 from DesignerSearchPatch import DesignerSearchPatch
+from FavoritesPatch import FavoritesPatch
